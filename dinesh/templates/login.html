@@ -1,0 +1,29 @@
+<form action="login" method="post">
+  {% csrf_token %}
+
+  <input type="text" name="username" placeholder=" enter the username" /><br />
+  <input
+    type="password"
+    name="password"
+    placeholder=" enter the Password"
+  /><br />
+  <input type="Submit" />
+</form>
+
+<div>
+  {%for message in messages %}
+  <h3>{{message}}</h3>
+  {% endfor %}
+  <style>
+    body {
+      background-color: lightblue;
+      text-align: center;
+      padding-top: 100px;
+      padding: 100px;
+      background-color: navy;
+      color: white;
+      animation: alternate;
+      font-size: larger;
+    }
+  </style>
+</div>
